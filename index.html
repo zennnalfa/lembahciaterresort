@@ -55,7 +55,7 @@ const categories = [
 ['Juices & Traditional Drinks',[
 ['Juice Strawberry','28925.62'],['Juice Nanas','24793.39'],['Juice Alpukat','24793.39'],['Juice Jambu','24793.39'],['Juice Melon','24793.39'],['Juice Jeruk','20661.16'],['Juice Mangga','24793.39'],['Bandrek Susu','16528.93'],['Bajigur','16528.93'],['Juice Semangka','24793.39']]]
 ];
-const fmt = n => Number(n).toLocaleString('id-ID',{minimumFractionDigits:2,maximumFractionDigits:2});
+const fmt = n => Number(n).toLocaleString('id-ID',{minimumFractionDigits:0,maximumFractionDigits:0});
 const grid=document.getElementById('menuGrid');
 categories.forEach(([name,items])=>{const section=document.createElement('section');section.className='category';const h=document.createElement('h3');h.textContent=name;section.appendChild(h);items.forEach(([item,price])=>{const row=document.createElement('div');row.className='item';const nm=document.createElement('span');nm.className='item-name';nm.textContent=item;const pr=document.createElement('span');pr.className='price';pr.textContent='Rp '+fmt(price);row.append(nm,pr);section.appendChild(row)});grid.appendChild(section)});
 </script>
