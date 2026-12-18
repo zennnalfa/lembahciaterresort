@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Food & Beverage Menu — Lembah Ciater Resort Managed by Sahid">
+<title>Food & Beverage Menu | Lembah Ciater Resort</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#142b20;--forest2:#203b2c;--gold:#c8a45c;--cream:#f8f2e7;--ink:#24251f;--muted:#77766d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f4efe5;color:var(--ink);font-family:'DM Sans',sans-serif}
+.hero{min-height:440px;color:white;background:linear-gradient(90deg,rgba(9,25,18,.88),rgba(9,25,18,.35)),url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=2000&q=85') center/cover;position:relative;display:flex;flex-direction:column}
+nav{width:min(1120px,92%);margin:auto;display:flex;align-items:center;justify-content:space-between;padding:24px 0;border-bottom:1px solid #ffffff40}.brand{display:flex;align-items:center;gap:12px}.brand-mark{width:46px;height:46px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-family:'Playfair Display';font-size:22px}.brand-name{font-family:'Playfair Display';font-size:17px;letter-spacing:1.3px}.brand-name small{display:block;font-family:'DM Sans';font-size:9px;letter-spacing:3px;color:#e2c98e;margin-top:4px}.navlinks{display:flex;gap:24px}.navlinks a{color:white;text-decoration:none;font-size:13px}.hero-copy{width:min(1120px,92%);margin:auto;padding:70px 0 95px}.eyebrow{text-transform:uppercase;letter-spacing:4px;color:#e5c985;font-size:11px}.hero h1{font:600 clamp(42px,7vw,76px)/1.05 'Playfair Display';margin:18px 0 12px}.hero h1 span{color:#e3c17b;font-style:italic}.hero p{color:#eee8da;font-size:15px;letter-spacing:.5px}.hero-rule{width:90px;height:2px;background:var(--gold);margin-top:28px}
+main{width:min(1120px,92%);margin:-42px auto 70px;position:relative}.menu-panel{background:var(--cream);border-radius:18px;padding:clamp(22px,4vw,48px);box-shadow:0 18px 55px #1a241a20}.intro{text-align:center;margin-bottom:34px}.intro h2{font:600 32px 'Playfair Display';margin:0 0 8px;color:var(--forest)}.intro p{margin:0;color:var(--muted);font-size:13px}.menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:38px 54px}.category{break-inside:avoid}.category h3{display:flex;align-items:center;gap:11px;font:600 20px 'Playfair Display';color:var(--forest);margin:0 0 14px;padding-bottom:10px;border-bottom:1px solid #d8cbaF}.category h3:before{content:'';width:8px;height:8px;background:var(--gold);transform:rotate(45deg);display:inline-block}.item{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px solid #e8dfd0;font-size:14px}.item-name{line-height:1.35}.price{white-space:nowrap;color:#4d513f;font-weight:600;font-variant-numeric:tabular-nums}.contact{background:var(--forest);color:#f7f0e3;padding:38px 24px;text-align:center}.contact h2{font:600 28px 'Playfair Display';margin:0 0 8px}.contact p{font-size:13px;color:#d9d8c9;margin:0 0 22px}.contact-row{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}.contact a,.contact .placeholder{display:inline-flex;align-items:center;gap:9px;padding:12px 18px;border:1px solid #b99b60;border-radius:30px;color:#fff;text-decoration:none;font-size:13px}.contact a:hover{background:#ffffff12}.social{margin-top:22px}.social a{border:0;text-decoration:underline;padding:0;color:#e5c985}.foot{background:#0e2118;color:#cfc9b8;text-align:center;padding:18px;font-size:11px;letter-spacing:1.5px}.note{font-size:11px;color:#8c887d;text-align:center;margin-top:22px}
+@media(max-width:700px){.hero{min-height:390px}.navlinks{gap:12px}.navlinks a{font-size:11px}.brand-name{font-size:14px}.hero-copy{padding:62px 0 80px}.menu-grid{grid-template-columns:1fr;gap:28px}.menu-panel{padding:25px 19px}.item{font-size:13px}.intro h2{font-size:27px}}
+@media(max-width:390px){.navlinks a:nth-child(2){display:none}.brand-mark{width:39px;height:39px}}
+</style>
+</head>
+<body>
+<header class="hero" id="home">
+<nav><div class="brand"><div class="brand-mark">LC</div><div class="brand-name">LEMBAH CIATER RESORT<small>MANAGED BY SAHID</small></div></div><div class="navlinks"><a href="#home">Home</a><a href="#menu">Menu</a><a href="#contact">Contact</a></div></nav>
+<div class="hero-copy"><div class="eyebrow">A taste of the highlands</div><h1>Food &amp; Beverage<br><span>Menu</span></h1><p>Good food, great mood. Enjoy your dining experience.</p><div class="hero-rule"></div></div>
+</header>
+<main id="menu"><section class="menu-panel"><div class="intro"><h2>Our Menu</h2><p>Freshly prepared for your enjoyable stay</p></div><div class="menu-grid" id="menuGrid"></div><div class="note">Harga ditampilkan sesuai daftar yang diberikan dan perlu dikonfirmasi sebelum dipublikasikan.</div></section></main>
+<section class="contact" id="contact"><h2>We'd Love to Serve You</h2><p>For reservations and orders, please contact our team.</p><div class="contact-row"><span class="placeholder">WhatsApp Hotel — nomor belum diisi</span><span class="placeholder">WhatsApp Restaurant — nomor belum diisi</span></div><div class="social">Instagram: <span>@username-hotel-belum-diisi</span></div></section>
+<footer class="foot">LEMBAH CIATER RESORT &nbsp; • &nbsp; MANAGED BY SAHID</footer>
+<script>
+const categories = [
+['Indonesian Favorites',[
+['Soto Ayam','37190.08'],['Tropical Fruit Salad','27272.73'],['Spring Roll Ayam','26446.28'],['Gado Gado','27272.73'],['Mie Rebus','33057.85'],['Mie Goreng','33057.85'],['Capcay Kuah','33057.85'],['Capcay Goreng','33057.85'],['Soto Bandung','45454.54'],['Nasi Goreng Kampung','37190.08'],['Nasi Goreng Sahid','41322.31'],['Nasi Tutug Oncom','20661.16'],['Sayur Asem','20661.16'],['Nasi Putih','14049.59']]],
+['Signature Dishes',[
+['Sapi Lada Hitam','53719.01'],['Sop Buntut','61983.47'],['Sop Buntut Bakar','61983.47'],['Sop Buntut Goreng','61983.47'],['Iga Bakar Lada Hitam','66115.70'],['Sate Maranggi','57851.24'],['Lembah Gurame Goreng','57851.24'],['Lembah Gurame Bakar','57851.24'],['Lembah Ikan Nila Goreng','45454.54'],['Lembah Ikan Nila Bakar','45454.54'],['Lembah Gepuk Daging Sarimas','61983.47'],['Sate Ayam','41322.31'],['Iga Sapi Garang Asam','57851.24'],['Ayam Bakar Geprek Sahid','41322.31'],['Lembah Ayam Goreng','45454.54'],['Lembah Ayam Bakar','45454.54']]],
+['Western & Light Meals',[
+['Fish & Chips','45454.55'],['Pasta Bolognise','49586.78'],['Pasta Aglio Olio','41322.31'],['Pasta Carbonara','49586.78'],['Club Sandwich','41322.31'],['Breaded Chicken Cutlets','45454.55']]],
+['Snacks & Sides',[
+['Pisang Goreng','24793.39'],['Chicken Wings','26446.28'],['Tempe Mendoan','20661.16'],['Tahu Goreng Bumbu Ceurik','20661.16'],['French Fries & Sausage','33057.85'],['Seasonal Fruit Sliced','28925.62'],['French Fries','28925.62'],['Tahu Goreng','20661.16'],['Tempe Goreng','20661.16']]],
+['Desserts',[
+['Neapolitan Ice Cream','28925.62'],['Banana Split','30578.51']]],
+['Coffee, Tea & Milk',[
+['White Coffee Original','16528.93'],['Moccacinno','16528.93'],['Cappuccino','16528.93'],['Kopi Hitam','12396.69'],['Kopi Susu','16528.93'],['Teh Manis','16528.93'],['Teh Tawar','12396.69'],['Susu Coklat','16528.93'],['Susu Vanilla','16528.93']]],
+['Juices & Traditional Drinks',[
+['Juice Strawberry','28925.62'],['Juice Nanas','24793.39'],['Juice Alpukat','24793.39'],['Juice Jambu','24793.39'],['Juice Melon','24793.39'],['Juice Jeruk','20661.16'],['Juice Mangga','24793.39'],['Bandrek Susu','16528.93'],['Bajigur','16528.93'],['Juice Semangka','24793.39']]]
+];
+const fmt = n => Number(n).toLocaleString('id-ID',{minimumFractionDigits:2,maximumFractionDigits:2});
+const grid=document.getElementById('menuGrid');
+categories.forEach(([name,items])=>{const section=document.createElement('section');section.className='category';const h=document.createElement('h3');h.textContent=name;section.appendChild(h);items.forEach(([item,price])=>{const row=document.createElement('div');row.className='item';const nm=document.createElement('span');nm.className='item-name';nm.textContent=item;const pr=document.createElement('span');pr.className='price';pr.textContent='Rp '+fmt(price);row.append(nm,pr);section.appendChild(row)});grid.appendChild(section)});
+</script>
+</body></html>
